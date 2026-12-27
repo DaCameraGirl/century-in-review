@@ -1,4 +1,4 @@
-import{s,w as h,x as u,f as i,c as p,m as l,e as t}from"./index-BwmhyX3j.js";const m=`# Methodology: Then vs Now Comparisons
+import{s,w as h,x as u,f as i,c as p,m as l,e as t}from"./index-w5N5CJSj.js";const m=`# Methodology: Then vs Now Comparisons
 
 This document explains how the figures in \`src/content/comparisons.json\` were selected, how dollar amounts are adjusted for inflation, and what the comparisons can and cannot tell you. Full citations for every source id live in \`src/content/extra/research_compare-sources.json\`.
 
@@ -55,8 +55,9 @@ When BLS publishes the 2026 annual average CPI-U (expected mid-January 2027), ad
     <p>The museum includes perspectives from outside the United States and Europe. It records harms as well as benefits: war, displacement, pollution, inequality, surveillance and the loss of work.</p>
     <div id="methodology">${g(m)}</div></section>`;return}s("Sources and licensing","Every source and media licence used in Century in Review.");const o=[...u.values()].sort((e,d)=>e.publisher.localeCompare(d.publisher)),c=new Set(i.flatMap(e=>e.sources));a.innerHTML=`<section class="wrap section"><p class="eyebrow">The archive</p><h1>Sources and licensing</h1>
   <p class="lede">${o.length} sources support ${i.length} milestones across ${p.length} chapters, illustrated by ${l.size} credited images.</p>
+  <p class="notice">Images keep their original licences, listed below. The three films adapt some images shared under Attribution-ShareAlike, so the films are released under CC BY-SA 4.0. Original text, narration, code and 3D models are by the Century in Review project.</p>
   <h2>Sources</h2><div style="overflow-x:auto"><table class="data"><thead><tr><th>Publisher</th><th>Title</th><th>Type</th><th>Accessed</th></tr></thead><tbody>
   ${o.map(e=>`<tr id="src-${t(e.id)}"><td>${t(e.publisher)}</td><td><a href="${t(e.url)}" target="_blank" rel="noopener noreferrer">${t(e.title)}</a>${c.has(e.id),""}</td><td>${t(e.type)}</td><td>${t(e.accessed)}</td></tr>`).join("")}</tbody></table></div>
   <h2 class="section" style="padding-bottom:0">Media register</h2><div style="overflow-x:auto"><table class="data"><thead><tr><th>Image</th><th>Date</th><th>Creator / attribution</th><th>Licence</th><th>Kind</th></tr></thead><tbody>
   ${[...l.values()].map(e=>`<tr><td><a href="${t(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">${t(e.title)}</a></td><td>${t(e.date)}</td><td>${t(e.attribution||e.creator)}</td><td>${e.licenseUrl?`<a href="${t(e.licenseUrl)}" target="_blank" rel="noopener noreferrer">${t(e.license)}</a>`:t(e.license)}</td><td>${t(e.kind)}</td></tr>`).join("")}</tbody></table></div></section>`}export{y as default};
-//# sourceMappingURL=sources-CPL2Wd0n.js.map
+//# sourceMappingURL=sources-UTwI5f5T.js.map

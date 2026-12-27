@@ -1129,6 +1129,54 @@
  },
  "video-trailer": {
   "file": "/video/trailer.mp4",
-  "dur": 47.06
+  "dur": 47.08
+ },
+ "video-journey": {
+  "file": "/video/journey.mp4",
+  "dur": 337.6
+ },
+ "video-documentary-mechanical-age": {
+  "file": "/video/documentary-mechanical-age.mp4",
+  "dur": 216.56
+ },
+ "video-documentary-survival-ingenuity": {
+  "file": "/video/documentary-survival-ingenuity.mp4",
+  "dur": 222.16
+ },
+ "video-documentary-world-transformed": {
+  "file": "/video/documentary-world-transformed.mp4",
+  "dur": 215.64
+ },
+ "video-documentary-technology-comes-home": {
+  "file": "/video/documentary-technology-comes-home.mp4",
+  "dur": 218.88
+ },
+ "video-documentary-beyond-earth": {
+  "file": "/video/documentary-beyond-earth.mp4",
+  "dur": 222.36
+ },
+ "video-documentary-digital-awakening": {
+  "file": "/video/documentary-digital-awakening.mp4",
+  "dur": 225.6
+ },
+ "video-documentary-personal-computer": {
+  "file": "/video/documentary-personal-computer.mp4",
+  "dur": 228.96
+ },
+ "video-documentary-connected-world": {
+  "file": "/video/documentary-connected-world.mp4",
+  "dur": 220.4
+ },
+ "video-documentary-life-goes-digital": {
+  "file": "/video/documentary-life-goes-digital.mp4",
+  "dur": 224.28
+ },
+ "video-documentary-always-connected": {
+  "file": "/video/documentary-always-connected.mp4",
+  "dur": 224.08
+ },
+ "video-documentary-age-of-intelligence": {
+  "file": "/video/documentary-age-of-intelligence.mp4",
+  "dur": 235.08
  }
 }
