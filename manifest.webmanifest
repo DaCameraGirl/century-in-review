@@ -1,0 +1,9 @@
+{
+  "name": "Century in Review 1926–2026: From Survival to Silicon",
+  "short_name": "Century in Review",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1424",
+  "theme_color": "#0b1424",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

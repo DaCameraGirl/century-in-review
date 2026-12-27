@@ -1,0 +1,1134 @@
+{
+ "trailer-0": {
+  "file": "/audio/trailer-0.webm",
+  "dur": 3.61
+ },
+ "trailer-1": {
+  "file": "/audio/trailer-1.webm",
+  "dur": 2.73
+ },
+ "trailer-2": {
+  "file": "/audio/trailer-2.webm",
+  "dur": 3.41
+ },
+ "trailer-3": {
+  "file": "/audio/trailer-3.webm",
+  "dur": 2.89
+ },
+ "trailer-4": {
+  "file": "/audio/trailer-4.webm",
+  "dur": 1.96
+ },
+ "trailer-5": {
+  "file": "/audio/trailer-5.webm",
+  "dur": 2.9
+ },
+ "trailer-6": {
+  "file": "/audio/trailer-6.webm",
+  "dur": 1.76
+ },
+ "trailer-7": {
+  "file": "/audio/trailer-7.webm",
+  "dur": 3.51
+ },
+ "trailer-8": {
+  "file": "/audio/trailer-8.webm",
+  "dur": 2.98
+ },
+ "doc-1920s-0": {
+  "file": "/audio/doc-1920s-0.webm",
+  "dur": 6.91
+ },
+ "doc-1920s-1": {
+  "file": "/audio/doc-1920s-1.webm",
+  "dur": 8.61
+ },
+ "doc-1920s-2": {
+  "file": "/audio/doc-1920s-2.webm",
+  "dur": 6.41
+ },
+ "doc-1920s-3": {
+  "file": "/audio/doc-1920s-3.webm",
+  "dur": 7.01
+ },
+ "doc-1920s-4": {
+  "file": "/audio/doc-1920s-4.webm",
+  "dur": 7.83
+ },
+ "doc-1920s-5": {
+  "file": "/audio/doc-1920s-5.webm",
+  "dur": 9.41
+ },
+ "doc-1920s-6": {
+  "file": "/audio/doc-1920s-6.webm",
+  "dur": 7.91
+ },
+ "doc-1920s-7": {
+  "file": "/audio/doc-1920s-7.webm",
+  "dur": 7.91
+ },
+ "doc-1920s-8": {
+  "file": "/audio/doc-1920s-8.webm",
+  "dur": 6.81
+ },
+ "doc-1920s-9": {
+  "file": "/audio/doc-1920s-9.webm",
+  "dur": 8.21
+ },
+ "doc-1920s-10": {
+  "file": "/audio/doc-1920s-10.webm",
+  "dur": 5.11
+ },
+ "doc-1920s-11": {
+  "file": "/audio/doc-1920s-11.webm",
+  "dur": 6.71
+ },
+ "doc-1920s-12": {
+  "file": "/audio/doc-1920s-12.webm",
+  "dur": 5.71
+ },
+ "doc-1920s-13": {
+  "file": "/audio/doc-1920s-13.webm",
+  "dur": 8.31
+ },
+ "doc-1920s-14": {
+  "file": "/audio/doc-1920s-14.webm",
+  "dur": 7.71
+ },
+ "doc-1920s-15": {
+  "file": "/audio/doc-1920s-15.webm",
+  "dur": 8.21
+ },
+ "doc-1920s-16": {
+  "file": "/audio/doc-1920s-16.webm",
+  "dur": 6.81
+ },
+ "doc-1920s-17": {
+  "file": "/audio/doc-1920s-17.webm",
+  "dur": 6.61
+ },
+ "doc-1920s-18": {
+  "file": "/audio/doc-1920s-18.webm",
+  "dur": 7.41
+ },
+ "doc-1920s-19": {
+  "file": "/audio/doc-1920s-19.webm",
+  "dur": 7.41
+ },
+ "doc-1920s-20": {
+  "file": "/audio/doc-1920s-20.webm",
+  "dur": 5.91
+ },
+ "doc-1920s-21": {
+  "file": "/audio/doc-1920s-21.webm",
+  "dur": 7.81
+ },
+ "doc-1920s-22": {
+  "file": "/audio/doc-1920s-22.webm",
+  "dur": 6.91
+ },
+ "doc-1930s-0": {
+  "file": "/audio/doc-1930s-0.webm",
+  "dur": 5.81
+ },
+ "doc-1930s-1": {
+  "file": "/audio/doc-1930s-1.webm",
+  "dur": 6.01
+ },
+ "doc-1930s-2": {
+  "file": "/audio/doc-1930s-2.webm",
+  "dur": 10.21
+ },
+ "doc-1930s-3": {
+  "file": "/audio/doc-1930s-3.webm",
+  "dur": 7.81
+ },
+ "doc-1930s-4": {
+  "file": "/audio/doc-1930s-4.webm",
+  "dur": 6.51
+ },
+ "doc-1930s-5": {
+  "file": "/audio/doc-1930s-5.webm",
+  "dur": 8.41
+ },
+ "doc-1930s-6": {
+  "file": "/audio/doc-1930s-6.webm",
+  "dur": 8.71
+ },
+ "doc-1930s-7": {
+  "file": "/audio/doc-1930s-7.webm",
+  "dur": 7.51
+ },
+ "doc-1930s-8": {
+  "file": "/audio/doc-1930s-8.webm",
+  "dur": 6.21
+ },
+ "doc-1930s-9": {
+  "file": "/audio/doc-1930s-9.webm",
+  "dur": 6.91
+ },
+ "doc-1930s-10": {
+  "file": "/audio/doc-1930s-10.webm",
+  "dur": 5.01
+ },
+ "doc-1930s-11": {
+  "file": "/audio/doc-1930s-11.webm",
+  "dur": 5.91
+ },
+ "doc-1930s-12": {
+  "file": "/audio/doc-1930s-12.webm",
+  "dur": 7.11
+ },
+ "doc-1930s-13": {
+  "file": "/audio/doc-1930s-13.webm",
+  "dur": 5.41
+ },
+ "doc-1930s-14": {
+  "file": "/audio/doc-1930s-14.webm",
+  "dur": 7.91
+ },
+ "doc-1930s-15": {
+  "file": "/audio/doc-1930s-15.webm",
+  "dur": 6.71
+ },
+ "doc-1930s-16": {
+  "file": "/audio/doc-1930s-16.webm",
+  "dur": 7.81
+ },
+ "doc-1930s-17": {
+  "file": "/audio/doc-1930s-17.webm",
+  "dur": 9.91
+ },
+ "doc-1930s-18": {
+  "file": "/audio/doc-1930s-18.webm",
+  "dur": 7.81
+ },
+ "doc-1930s-19": {
+  "file": "/audio/doc-1930s-19.webm",
+  "dur": 7.51
+ },
+ "doc-1930s-20": {
+  "file": "/audio/doc-1930s-20.webm",
+  "dur": 8.01
+ },
+ "doc-1930s-21": {
+  "file": "/audio/doc-1930s-21.webm",
+  "dur": 5.91
+ },
+ "doc-1930s-22": {
+  "file": "/audio/doc-1930s-22.webm",
+  "dur": 5.91
+ },
+ "doc-1930s-23": {
+  "file": "/audio/doc-1930s-23.webm",
+  "dur": 6.41
+ },
+ "doc-1930s-24": {
+  "file": "/audio/doc-1930s-24.webm",
+  "dur": 7.61
+ },
+ "doc-1940s-0": {
+  "file": "/audio/doc-1940s-0.webm",
+  "dur": 5.31
+ },
+ "doc-1940s-1": {
+  "file": "/audio/doc-1940s-1.webm",
+  "dur": 7.81
+ },
+ "doc-1940s-2": {
+  "file": "/audio/doc-1940s-2.webm",
+  "dur": 6.91
+ },
+ "doc-1940s-3": {
+  "file": "/audio/doc-1940s-3.webm",
+  "dur": 7.41
+ },
+ "doc-1940s-4": {
+  "file": "/audio/doc-1940s-4.webm",
+  "dur": 7.63
+ },
+ "doc-1940s-5": {
+  "file": "/audio/doc-1940s-5.webm",
+  "dur": 8.31
+ },
+ "doc-1940s-6": {
+  "file": "/audio/doc-1940s-6.webm",
+  "dur": 7.91
+ },
+ "doc-1940s-7": {
+  "file": "/audio/doc-1940s-7.webm",
+  "dur": 9.71
+ },
+ "doc-1940s-8": {
+  "file": "/audio/doc-1940s-8.webm",
+  "dur": 3.51
+ },
+ "doc-1940s-9": {
+  "file": "/audio/doc-1940s-9.webm",
+  "dur": 8.91
+ },
+ "doc-1940s-10": {
+  "file": "/audio/doc-1940s-10.webm",
+  "dur": 7.11
+ },
+ "doc-1940s-11": {
+  "file": "/audio/doc-1940s-11.webm",
+  "dur": 6.71
+ },
+ "doc-1940s-12": {
+  "file": "/audio/doc-1940s-12.webm",
+  "dur": 6.41
+ },
+ "doc-1940s-13": {
+  "file": "/audio/doc-1940s-13.webm",
+  "dur": 7.91
+ },
+ "doc-1940s-14": {
+  "file": "/audio/doc-1940s-14.webm",
+  "dur": 7.91
+ },
+ "doc-1940s-15": {
+  "file": "/audio/doc-1940s-15.webm",
+  "dur": 5.21
+ },
+ "doc-1940s-16": {
+  "file": "/audio/doc-1940s-16.webm",
+  "dur": 7.21
+ },
+ "doc-1940s-17": {
+  "file": "/audio/doc-1940s-17.webm",
+  "dur": 9.81
+ },
+ "doc-1940s-18": {
+  "file": "/audio/doc-1940s-18.webm",
+  "dur": 6.51
+ },
+ "doc-1940s-19": {
+  "file": "/audio/doc-1940s-19.webm",
+  "dur": 7.01
+ },
+ "doc-1940s-20": {
+  "file": "/audio/doc-1940s-20.webm",
+  "dur": 7.41
+ },
+ "doc-1940s-21": {
+  "file": "/audio/doc-1940s-21.webm",
+  "dur": 10.21
+ },
+ "doc-1940s-22": {
+  "file": "/audio/doc-1940s-22.webm",
+  "dur": 7.71
+ },
+ "doc-1940s-23": {
+  "file": "/audio/doc-1940s-23.webm",
+  "dur": 7.01
+ },
+ "doc-1950s-0": {
+  "file": "/audio/doc-1950s-0.webm",
+  "dur": 3.21
+ },
+ "doc-1950s-1": {
+  "file": "/audio/doc-1950s-1.webm",
+  "dur": 9.91
+ },
+ "doc-1950s-2": {
+  "file": "/audio/doc-1950s-2.webm",
+  "dur": 8.53
+ },
+ "doc-1950s-3": {
+  "file": "/audio/doc-1950s-3.webm",
+  "dur": 7.91
+ },
+ "doc-1950s-4": {
+  "file": "/audio/doc-1950s-4.webm",
+  "dur": 9.21
+ },
+ "doc-1950s-5": {
+  "file": "/audio/doc-1950s-5.webm",
+  "dur": 6.61
+ },
+ "doc-1950s-6": {
+  "file": "/audio/doc-1950s-6.webm",
+  "dur": 6.91
+ },
+ "doc-1950s-7": {
+  "file": "/audio/doc-1950s-7.webm",
+  "dur": 5.61
+ },
+ "doc-1950s-8": {
+  "file": "/audio/doc-1950s-8.webm",
+  "dur": 5.91
+ },
+ "doc-1950s-9": {
+  "file": "/audio/doc-1950s-9.webm",
+  "dur": 8.61
+ },
+ "doc-1950s-10": {
+  "file": "/audio/doc-1950s-10.webm",
+  "dur": 5.51
+ },
+ "doc-1950s-11": {
+  "file": "/audio/doc-1950s-11.webm",
+  "dur": 5.41
+ },
+ "doc-1950s-12": {
+  "file": "/audio/doc-1950s-12.webm",
+  "dur": 7.11
+ },
+ "doc-1950s-13": {
+  "file": "/audio/doc-1950s-13.webm",
+  "dur": 8.81
+ },
+ "doc-1950s-14": {
+  "file": "/audio/doc-1950s-14.webm",
+  "dur": 5.31
+ },
+ "doc-1950s-15": {
+  "file": "/audio/doc-1950s-15.webm",
+  "dur": 8.81
+ },
+ "doc-1950s-16": {
+  "file": "/audio/doc-1950s-16.webm",
+  "dur": 8.51
+ },
+ "doc-1950s-17": {
+  "file": "/audio/doc-1950s-17.webm",
+  "dur": 7.81
+ },
+ "doc-1950s-18": {
+  "file": "/audio/doc-1950s-18.webm",
+  "dur": 8.01
+ },
+ "doc-1950s-19": {
+  "file": "/audio/doc-1950s-19.webm",
+  "dur": 5.51
+ },
+ "doc-1950s-20": {
+  "file": "/audio/doc-1950s-20.webm",
+  "dur": 6.31
+ },
+ "doc-1950s-21": {
+  "file": "/audio/doc-1950s-21.webm",
+  "dur": 6.81
+ },
+ "doc-1950s-22": {
+  "file": "/audio/doc-1950s-22.webm",
+  "dur": 6.91
+ },
+ "doc-1950s-23": {
+  "file": "/audio/doc-1950s-23.webm",
+  "dur": 7.61
+ },
+ "doc-1950s-24": {
+  "file": "/audio/doc-1950s-24.webm",
+  "dur": 5.61
+ },
+ "doc-1950s-25": {
+  "file": "/audio/doc-1950s-25.webm",
+  "dur": 5.91
+ },
+ "doc-1960s-0": {
+  "file": "/audio/doc-1960s-0.webm",
+  "dur": 9.41
+ },
+ "doc-1960s-1": {
+  "file": "/audio/doc-1960s-1.webm",
+  "dur": 8.31
+ },
+ "doc-1960s-2": {
+  "file": "/audio/doc-1960s-2.webm",
+  "dur": 7.61
+ },
+ "doc-1960s-3": {
+  "file": "/audio/doc-1960s-3.webm",
+  "dur": 7.41
+ },
+ "doc-1960s-4": {
+  "file": "/audio/doc-1960s-4.webm",
+  "dur": 5.81
+ },
+ "doc-1960s-5": {
+  "file": "/audio/doc-1960s-5.webm",
+  "dur": 6.01
+ },
+ "doc-1960s-6": {
+  "file": "/audio/doc-1960s-6.webm",
+  "dur": 7.61
+ },
+ "doc-1960s-7": {
+  "file": "/audio/doc-1960s-7.webm",
+  "dur": 7.01
+ },
+ "doc-1960s-8": {
+  "file": "/audio/doc-1960s-8.webm",
+  "dur": 6.71
+ },
+ "doc-1960s-9": {
+  "file": "/audio/doc-1960s-9.webm",
+  "dur": 8.01
+ },
+ "doc-1960s-10": {
+  "file": "/audio/doc-1960s-10.webm",
+  "dur": 6.71
+ },
+ "doc-1960s-11": {
+  "file": "/audio/doc-1960s-11.webm",
+  "dur": 7.51
+ },
+ "doc-1960s-12": {
+  "file": "/audio/doc-1960s-12.webm",
+  "dur": 6.31
+ },
+ "doc-1960s-13": {
+  "file": "/audio/doc-1960s-13.webm",
+  "dur": 6.31
+ },
+ "doc-1960s-14": {
+  "file": "/audio/doc-1960s-14.webm",
+  "dur": 8.23
+ },
+ "doc-1960s-15": {
+  "file": "/audio/doc-1960s-15.webm",
+  "dur": 6.81
+ },
+ "doc-1960s-16": {
+  "file": "/audio/doc-1960s-16.webm",
+  "dur": 6.91
+ },
+ "doc-1960s-17": {
+  "file": "/audio/doc-1960s-17.webm",
+  "dur": 7.01
+ },
+ "doc-1960s-18": {
+  "file": "/audio/doc-1960s-18.webm",
+  "dur": 6.31
+ },
+ "doc-1960s-19": {
+  "file": "/audio/doc-1960s-19.webm",
+  "dur": 4.23
+ },
+ "doc-1960s-20": {
+  "file": "/audio/doc-1960s-20.webm",
+  "dur": 6.81
+ },
+ "doc-1960s-21": {
+  "file": "/audio/doc-1960s-21.webm",
+  "dur": 5.51
+ },
+ "doc-1960s-22": {
+  "file": "/audio/doc-1960s-22.webm",
+  "dur": 5.81
+ },
+ "doc-1960s-23": {
+  "file": "/audio/doc-1960s-23.webm",
+  "dur": 6.61
+ },
+ "doc-1960s-24": {
+  "file": "/audio/doc-1960s-24.webm",
+  "dur": 6.91
+ },
+ "doc-1970s-0": {
+  "file": "/audio/doc-1970s-0.webm",
+  "dur": 7.51
+ },
+ "doc-1970s-1": {
+  "file": "/audio/doc-1970s-1.webm",
+  "dur": 8.81
+ },
+ "doc-1970s-2": {
+  "file": "/audio/doc-1970s-2.webm",
+  "dur": 6.71
+ },
+ "doc-1970s-3": {
+  "file": "/audio/doc-1970s-3.webm",
+  "dur": 6.11
+ },
+ "doc-1970s-4": {
+  "file": "/audio/doc-1970s-4.webm",
+  "dur": 8.01
+ },
+ "doc-1970s-5": {
+  "file": "/audio/doc-1970s-5.webm",
+  "dur": 7.11
+ },
+ "doc-1970s-6": {
+  "file": "/audio/doc-1970s-6.webm",
+  "dur": 8.51
+ },
+ "doc-1970s-7": {
+  "file": "/audio/doc-1970s-7.webm",
+  "dur": 7.21
+ },
+ "doc-1970s-8": {
+  "file": "/audio/doc-1970s-8.webm",
+  "dur": 7.11
+ },
+ "doc-1970s-9": {
+  "file": "/audio/doc-1970s-9.webm",
+  "dur": 8.21
+ },
+ "doc-1970s-10": {
+  "file": "/audio/doc-1970s-10.webm",
+  "dur": 9.11
+ },
+ "doc-1970s-11": {
+  "file": "/audio/doc-1970s-11.webm",
+  "dur": 5.91
+ },
+ "doc-1970s-12": {
+  "file": "/audio/doc-1970s-12.webm",
+  "dur": 5.41
+ },
+ "doc-1970s-13": {
+  "file": "/audio/doc-1970s-13.webm",
+  "dur": 6.51
+ },
+ "doc-1970s-14": {
+  "file": "/audio/doc-1970s-14.webm",
+  "dur": 8.01
+ },
+ "doc-1970s-15": {
+  "file": "/audio/doc-1970s-15.webm",
+  "dur": 6.71
+ },
+ "doc-1970s-16": {
+  "file": "/audio/doc-1970s-16.webm",
+  "dur": 9.21
+ },
+ "doc-1970s-17": {
+  "file": "/audio/doc-1970s-17.webm",
+  "dur": 6.71
+ },
+ "doc-1970s-18": {
+  "file": "/audio/doc-1970s-18.webm",
+  "dur": 7.31
+ },
+ "doc-1970s-19": {
+  "file": "/audio/doc-1970s-19.webm",
+  "dur": 6.11
+ },
+ "doc-1970s-20": {
+  "file": "/audio/doc-1970s-20.webm",
+  "dur": 6.71
+ },
+ "doc-1970s-21": {
+  "file": "/audio/doc-1970s-21.webm",
+  "dur": 6.21
+ },
+ "doc-1970s-22": {
+  "file": "/audio/doc-1970s-22.webm",
+  "dur": 8.71
+ },
+ "doc-1970s-23": {
+  "file": "/audio/doc-1970s-23.webm",
+  "dur": 6.61
+ },
+ "doc-1970s-24": {
+  "file": "/audio/doc-1970s-24.webm",
+  "dur": 7.11
+ },
+ "doc-1980s-0": {
+  "file": "/audio/doc-1980s-0.webm",
+  "dur": 8.41
+ },
+ "doc-1980s-1": {
+  "file": "/audio/doc-1980s-1.webm",
+  "dur": 7.71
+ },
+ "doc-1980s-2": {
+  "file": "/audio/doc-1980s-2.webm",
+  "dur": 6.91
+ },
+ "doc-1980s-3": {
+  "file": "/audio/doc-1980s-3.webm",
+  "dur": 6.81
+ },
+ "doc-1980s-4": {
+  "file": "/audio/doc-1980s-4.webm",
+  "dur": 7.81
+ },
+ "doc-1980s-5": {
+  "file": "/audio/doc-1980s-5.webm",
+  "dur": 6.51
+ },
+ "doc-1980s-6": {
+  "file": "/audio/doc-1980s-6.webm",
+  "dur": 7.71
+ },
+ "doc-1980s-7": {
+  "file": "/audio/doc-1980s-7.webm",
+  "dur": 9.01
+ },
+ "doc-1980s-8": {
+  "file": "/audio/doc-1980s-8.webm",
+  "dur": 6.81
+ },
+ "doc-1980s-9": {
+  "file": "/audio/doc-1980s-9.webm",
+  "dur": 8.31
+ },
+ "doc-1980s-10": {
+  "file": "/audio/doc-1980s-10.webm",
+  "dur": 8.51
+ },
+ "doc-1980s-11": {
+  "file": "/audio/doc-1980s-11.webm",
+  "dur": 6.31
+ },
+ "doc-1980s-12": {
+  "file": "/audio/doc-1980s-12.webm",
+  "dur": 7.61
+ },
+ "doc-1980s-13": {
+  "file": "/audio/doc-1980s-13.webm",
+  "dur": 9.71
+ },
+ "doc-1980s-14": {
+  "file": "/audio/doc-1980s-14.webm",
+  "dur": 8.21
+ },
+ "doc-1980s-15": {
+  "file": "/audio/doc-1980s-15.webm",
+  "dur": 6.81
+ },
+ "doc-1980s-16": {
+  "file": "/audio/doc-1980s-16.webm",
+  "dur": 8.01
+ },
+ "doc-1980s-17": {
+  "file": "/audio/doc-1980s-17.webm",
+  "dur": 8.31
+ },
+ "doc-1980s-18": {
+  "file": "/audio/doc-1980s-18.webm",
+  "dur": 7.81
+ },
+ "doc-1980s-19": {
+  "file": "/audio/doc-1980s-19.webm",
+  "dur": 8.31
+ },
+ "doc-1980s-20": {
+  "file": "/audio/doc-1980s-20.webm",
+  "dur": 7.41
+ },
+ "doc-1980s-21": {
+  "file": "/audio/doc-1980s-21.webm",
+  "dur": 5.71
+ },
+ "doc-1980s-22": {
+  "file": "/audio/doc-1980s-22.webm",
+  "dur": 6.71
+ },
+ "doc-1980s-23": {
+  "file": "/audio/doc-1980s-23.webm",
+  "dur": 6.51
+ },
+ "doc-1990s-0": {
+  "file": "/audio/doc-1990s-0.webm",
+  "dur": 10.41
+ },
+ "doc-1990s-1": {
+  "file": "/audio/doc-1990s-1.webm",
+  "dur": 7.61
+ },
+ "doc-1990s-2": {
+  "file": "/audio/doc-1990s-2.webm",
+  "dur": 8.21
+ },
+ "doc-1990s-3": {
+  "file": "/audio/doc-1990s-3.webm",
+  "dur": 5.01
+ },
+ "doc-1990s-4": {
+  "file": "/audio/doc-1990s-4.webm",
+  "dur": 7.71
+ },
+ "doc-1990s-5": {
+  "file": "/audio/doc-1990s-5.webm",
+  "dur": 9.51
+ },
+ "doc-1990s-6": {
+  "file": "/audio/doc-1990s-6.webm",
+  "dur": 6.51
+ },
+ "doc-1990s-7": {
+  "file": "/audio/doc-1990s-7.webm",
+  "dur": 7.11
+ },
+ "doc-1990s-8": {
+  "file": "/audio/doc-1990s-8.webm",
+  "dur": 7.81
+ },
+ "doc-1990s-9": {
+  "file": "/audio/doc-1990s-9.webm",
+  "dur": 8.41
+ },
+ "doc-1990s-10": {
+  "file": "/audio/doc-1990s-10.webm",
+  "dur": 8.61
+ },
+ "doc-1990s-11": {
+  "file": "/audio/doc-1990s-11.webm",
+  "dur": 8.41
+ },
+ "doc-1990s-12": {
+  "file": "/audio/doc-1990s-12.webm",
+  "dur": 6.11
+ },
+ "doc-1990s-13": {
+  "file": "/audio/doc-1990s-13.webm",
+  "dur": 8.71
+ },
+ "doc-1990s-14": {
+  "file": "/audio/doc-1990s-14.webm",
+  "dur": 6.91
+ },
+ "doc-1990s-15": {
+  "file": "/audio/doc-1990s-15.webm",
+  "dur": 7.31
+ },
+ "doc-1990s-16": {
+  "file": "/audio/doc-1990s-16.webm",
+  "dur": 4.81
+ },
+ "doc-1990s-17": {
+  "file": "/audio/doc-1990s-17.webm",
+  "dur": 7.11
+ },
+ "doc-1990s-18": {
+  "file": "/audio/doc-1990s-18.webm",
+  "dur": 7.01
+ },
+ "doc-1990s-19": {
+  "file": "/audio/doc-1990s-19.webm",
+  "dur": 6.81
+ },
+ "doc-1990s-20": {
+  "file": "/audio/doc-1990s-20.webm",
+  "dur": 5.91
+ },
+ "doc-1990s-21": {
+  "file": "/audio/doc-1990s-21.webm",
+  "dur": 8.51
+ },
+ "doc-1990s-22": {
+  "file": "/audio/doc-1990s-22.webm",
+  "dur": 3.41
+ },
+ "doc-1990s-23": {
+  "file": "/audio/doc-1990s-23.webm",
+  "dur": 7.51
+ },
+ "doc-2000s-0": {
+  "file": "/audio/doc-2000s-0.webm",
+  "dur": 10.41
+ },
+ "doc-2000s-1": {
+  "file": "/audio/doc-2000s-1.webm",
+  "dur": 7.61
+ },
+ "doc-2000s-2": {
+  "file": "/audio/doc-2000s-2.webm",
+  "dur": 8.21
+ },
+ "doc-2000s-3": {
+  "file": "/audio/doc-2000s-3.webm",
+  "dur": 7.91
+ },
+ "doc-2000s-4": {
+  "file": "/audio/doc-2000s-4.webm",
+  "dur": 7.51
+ },
+ "doc-2000s-5": {
+  "file": "/audio/doc-2000s-5.webm",
+  "dur": 6.41
+ },
+ "doc-2000s-6": {
+  "file": "/audio/doc-2000s-6.webm",
+  "dur": 7.41
+ },
+ "doc-2000s-7": {
+  "file": "/audio/doc-2000s-7.webm",
+  "dur": 5.71
+ },
+ "doc-2000s-8": {
+  "file": "/audio/doc-2000s-8.webm",
+  "dur": 5.71
+ },
+ "doc-2000s-9": {
+  "file": "/audio/doc-2000s-9.webm",
+  "dur": 8.01
+ },
+ "doc-2000s-10": {
+  "file": "/audio/doc-2000s-10.webm",
+  "dur": 7.31
+ },
+ "doc-2000s-11": {
+  "file": "/audio/doc-2000s-11.webm",
+  "dur": 6.41
+ },
+ "doc-2000s-12": {
+  "file": "/audio/doc-2000s-12.webm",
+  "dur": 8.11
+ },
+ "doc-2000s-13": {
+  "file": "/audio/doc-2000s-13.webm",
+  "dur": 4.81
+ },
+ "doc-2000s-14": {
+  "file": "/audio/doc-2000s-14.webm",
+  "dur": 8.11
+ },
+ "doc-2000s-15": {
+  "file": "/audio/doc-2000s-15.webm",
+  "dur": 6.71
+ },
+ "doc-2000s-16": {
+  "file": "/audio/doc-2000s-16.webm",
+  "dur": 7.31
+ },
+ "doc-2000s-17": {
+  "file": "/audio/doc-2000s-17.webm",
+  "dur": 9.01
+ },
+ "doc-2000s-18": {
+  "file": "/audio/doc-2000s-18.webm",
+  "dur": 6.61
+ },
+ "doc-2000s-19": {
+  "file": "/audio/doc-2000s-19.webm",
+  "dur": 6.81
+ },
+ "doc-2000s-20": {
+  "file": "/audio/doc-2000s-20.webm",
+  "dur": 7.11
+ },
+ "doc-2000s-21": {
+  "file": "/audio/doc-2000s-21.webm",
+  "dur": 6.11
+ },
+ "doc-2000s-22": {
+  "file": "/audio/doc-2000s-22.webm",
+  "dur": 4.11
+ },
+ "doc-2000s-23": {
+  "file": "/audio/doc-2000s-23.webm",
+  "dur": 6.01
+ },
+ "doc-2000s-24": {
+  "file": "/audio/doc-2000s-24.webm",
+  "dur": 6.81
+ },
+ "doc-2010s-0": {
+  "file": "/audio/doc-2010s-0.webm",
+  "dur": 7.81
+ },
+ "doc-2010s-1": {
+  "file": "/audio/doc-2010s-1.webm",
+  "dur": 7.51
+ },
+ "doc-2010s-2": {
+  "file": "/audio/doc-2010s-2.webm",
+  "dur": 7.41
+ },
+ "doc-2010s-3": {
+  "file": "/audio/doc-2010s-3.webm",
+  "dur": 9.11
+ },
+ "doc-2010s-4": {
+  "file": "/audio/doc-2010s-4.webm",
+  "dur": 5.51
+ },
+ "doc-2010s-5": {
+  "file": "/audio/doc-2010s-5.webm",
+  "dur": 6.91
+ },
+ "doc-2010s-6": {
+  "file": "/audio/doc-2010s-6.webm",
+  "dur": 6.51
+ },
+ "doc-2010s-7": {
+  "file": "/audio/doc-2010s-7.webm",
+  "dur": 4.91
+ },
+ "doc-2010s-8": {
+  "file": "/audio/doc-2010s-8.webm",
+  "dur": 4.71
+ },
+ "doc-2010s-9": {
+  "file": "/audio/doc-2010s-9.webm",
+  "dur": 5.61
+ },
+ "doc-2010s-10": {
+  "file": "/audio/doc-2010s-10.webm",
+  "dur": 8.11
+ },
+ "doc-2010s-11": {
+  "file": "/audio/doc-2010s-11.webm",
+  "dur": 4.31
+ },
+ "doc-2010s-12": {
+  "file": "/audio/doc-2010s-12.webm",
+  "dur": 8.41
+ },
+ "doc-2010s-13": {
+  "file": "/audio/doc-2010s-13.webm",
+  "dur": 5.91
+ },
+ "doc-2010s-14": {
+  "file": "/audio/doc-2010s-14.webm",
+  "dur": 11.21
+ },
+ "doc-2010s-15": {
+  "file": "/audio/doc-2010s-15.webm",
+  "dur": 5.31
+ },
+ "doc-2010s-16": {
+  "file": "/audio/doc-2010s-16.webm",
+  "dur": 5.81
+ },
+ "doc-2010s-17": {
+  "file": "/audio/doc-2010s-17.webm",
+  "dur": 8.21
+ },
+ "doc-2010s-18": {
+  "file": "/audio/doc-2010s-18.webm",
+  "dur": 5.51
+ },
+ "doc-2010s-19": {
+  "file": "/audio/doc-2010s-19.webm",
+  "dur": 6.41
+ },
+ "doc-2010s-20": {
+  "file": "/audio/doc-2010s-20.webm",
+  "dur": 3.61
+ },
+ "doc-2010s-21": {
+  "file": "/audio/doc-2010s-21.webm",
+  "dur": 7.71
+ },
+ "doc-2010s-22": {
+  "file": "/audio/doc-2010s-22.webm",
+  "dur": 5.61
+ },
+ "doc-2010s-23": {
+  "file": "/audio/doc-2010s-23.webm",
+  "dur": 7.01
+ },
+ "doc-2010s-24": {
+  "file": "/audio/doc-2010s-24.webm",
+  "dur": 4.31
+ },
+ "doc-2010s-25": {
+  "file": "/audio/doc-2010s-25.webm",
+  "dur": 6.01
+ },
+ "doc-2020s-0": {
+  "file": "/audio/doc-2020s-0.webm",
+  "dur": 6.21
+ },
+ "doc-2020s-1": {
+  "file": "/audio/doc-2020s-1.webm",
+  "dur": 6.61
+ },
+ "doc-2020s-2": {
+  "file": "/audio/doc-2020s-2.webm",
+  "dur": 6.41
+ },
+ "doc-2020s-3": {
+  "file": "/audio/doc-2020s-3.webm",
+  "dur": 5.61
+ },
+ "doc-2020s-4": {
+  "file": "/audio/doc-2020s-4.webm",
+  "dur": 8.01
+ },
+ "doc-2020s-5": {
+  "file": "/audio/doc-2020s-5.webm",
+  "dur": 11.81
+ },
+ "doc-2020s-6": {
+  "file": "/audio/doc-2020s-6.webm",
+  "dur": 6.71
+ },
+ "doc-2020s-7": {
+  "file": "/audio/doc-2020s-7.webm",
+  "dur": 7.41
+ },
+ "doc-2020s-8": {
+  "file": "/audio/doc-2020s-8.webm",
+  "dur": 6.51
+ },
+ "doc-2020s-9": {
+  "file": "/audio/doc-2020s-9.webm",
+  "dur": 6.21
+ },
+ "doc-2020s-10": {
+  "file": "/audio/doc-2020s-10.webm",
+  "dur": 5.81
+ },
+ "doc-2020s-11": {
+  "file": "/audio/doc-2020s-11.webm",
+  "dur": 6.11
+ },
+ "doc-2020s-12": {
+  "file": "/audio/doc-2020s-12.webm",
+  "dur": 7.61
+ },
+ "doc-2020s-13": {
+  "file": "/audio/doc-2020s-13.webm",
+  "dur": 5.91
+ },
+ "doc-2020s-14": {
+  "file": "/audio/doc-2020s-14.webm",
+  "dur": 6.21
+ },
+ "doc-2020s-15": {
+  "file": "/audio/doc-2020s-15.webm",
+  "dur": 7.11
+ },
+ "doc-2020s-16": {
+  "file": "/audio/doc-2020s-16.webm",
+  "dur": 7.01
+ },
+ "doc-2020s-17": {
+  "file": "/audio/doc-2020s-17.webm",
+  "dur": 5.91
+ },
+ "doc-2020s-18": {
+  "file": "/audio/doc-2020s-18.webm",
+  "dur": 5.51
+ },
+ "doc-2020s-19": {
+  "file": "/audio/doc-2020s-19.webm",
+  "dur": 6.01
+ },
+ "doc-2020s-20": {
+  "file": "/audio/doc-2020s-20.webm",
+  "dur": 5.91
+ },
+ "doc-2020s-21": {
+  "file": "/audio/doc-2020s-21.webm",
+  "dur": 6.61
+ },
+ "doc-2020s-22": {
+  "file": "/audio/doc-2020s-22.webm",
+  "dur": 5.01
+ },
+ "doc-2020s-23": {
+  "file": "/audio/doc-2020s-23.webm",
+  "dur": 5.61
+ },
+ "doc-2020s-24": {
+  "file": "/audio/doc-2020s-24.webm",
+  "dur": 4.61
+ },
+ "doc-2020s-25": {
+  "file": "/audio/doc-2020s-25.webm",
+  "dur": 10.61
+ },
+ "video-trailer": {
+  "file": "/video/trailer.mp4",
+  "dur": 47.06
+ }
+}
