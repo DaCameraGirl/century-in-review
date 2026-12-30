@@ -1,0 +1,3 @@
+import{s as a}from"./index-vXvEI7II.js";import{decadeTiles as t}from"./home-DnurmHQe.js";function n(e){a("Chapters","Eleven chapters of technology and everyday life, 1926 to 2026."),e.innerHTML=`<section class="section wrap"><p class="eyebrow">The galleries</p><h1>Eleven chapters</h1>
+  <p class="lede" style="max-width:780px">The century in eleven rooms, from the mechanical age of the late 1920s to the age of artificial intelligence. Each chapter covers invention alongside hardship, daily life, the economy and the view from beyond any single country.</p>${t()}</section>`}export{n as default};
+//# sourceMappingURL=chapters-CkAdlK1b.js.map
